@@ -2,10 +2,6 @@
 <h3 align="center">Full Stack Developer</h3>
 
 <p align="center">
-  <img src="https://avatars.githubusercontent.com/u/114417655?v=4" alt="zaindotdev" />
-</p>
-
-<p align="center">
  <img src='https://trophy.benkou.dev/?username=zaindotdev&theme=light' alt='trophies'/>
 </p>
 
