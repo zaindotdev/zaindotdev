@@ -1,29 +1,5 @@
 <h1 align="center">Hi 👋, I'm Muhammad Zain</h1>
 <h3 align="center">Full Stack Developer</h3>
-
-<p align="center">
- <img src='https://trophy.benkou.dev/?username=zaindotdev&theme=light' alt='trophies'/>
-</p>
-
----
-
-- 🔭 Currently building **[Interview AI](https://interview-ai.live)** — an AI-powered voice interview prep platform that helps you practice, get feedback, and boost your confidence before the real thing.
-
-- 🛠️ Stack: **Next.js · TypeScript · PostgreSQL · Prisma · Redis · Stripe · NextAuth · VAPI**
-
-- 📱 Also shipping **Apex Fitness Coach** — a React Native app with AI meal analysis, step tracking, and personalized workout plans (Supabase · Expo · RevenueCat)
-
-- 🌱 Currently deepening: **System Design · Backend Architecture · Freelance Growth**
-
-- 💬 Ask me about **Next.js, TypeScript, Prisma, REST APIs, React Native, or how to ship solo**
-
-- 📫 Reach me at **mrzain1011@gmail.com**
-
-- ⚡ Final-year BS Software Engineering @ Islamia University of Bahawalpur
-
----
-
-<h3 align="left">Connect with me:</h3>
  
 [![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/zaindotdev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/zaindotdev)
